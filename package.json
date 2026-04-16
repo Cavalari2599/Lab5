@@ -22,6 +22,7 @@
   },
   "homepage": "https://github.com/Cavalari2599/Lab5#readme",
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "servor": "^4.0.2"
   }
 }
